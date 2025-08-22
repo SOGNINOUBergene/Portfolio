@@ -1,0 +1,31 @@
+{
+  "home": "Accueil",
+  "services": "Services",
+  "skills": "Compétences",
+  "projects": "Projets",
+  "hello": "Bonjour",
+  "intro_name": "Je suis",
+  "about_me": "Je suis une développeuse fullstack avec un an d'expérience, utilisant React et Node.js. Contactez-moi si vous avez besoin de mes services.",
+  "contact_me": "Contactez-moi",
+
+  "about_title": "À propos",
+  "about_name": "Je suis Bergene SOGNINOU",
+  "about_description": "Passionnée par la technologie et le design, je suis une professionnelle polyvalente et créative. Ma vision est de créer des solutions web innovantes. Avec une expertise en développement fullstack, en design graphique avec Figma, et en développement WordPress, je marie compétences techniques et sens esthétique pour offrir des projets de qualité. Je suis animée par un désir constant d'apprendre et de m'adapter aux évolutions technologiques, tout en gardant l'utilisateur au cœur de mes préoccupations.",
+  "view_cv": "Voir mon CV",
+
+  "competences_title": "Compétences",
+  "skill_html": "HTML5",
+  "skill_css": "CSS3",
+  "skill_js": "JavaScript",
+  "skill_django": "React",
+  "skill_laravel": "PHP",
+  "skill_ui": "UX/UI",
+
+  "projects_title": "Mes Projets",
+  "project_ecommerce": "Plateforme E-commerce",
+  "project_sante": "Plateforme Santé et bien-être",
+  "project_location": "Location de voiture",
+
+  "footer_name": "BNumerique",
+  "footer_copyright": "Tous droits réservés"
+}

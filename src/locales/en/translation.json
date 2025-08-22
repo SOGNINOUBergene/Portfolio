@@ -1,0 +1,31 @@
+{
+  "home": "Home",
+  "services": "Services",
+  "skills": "Skills",
+  "projects": "Projects",
+  "hello": "Hello",
+  "intro_name": "I am",
+  "about_me": "I am a fullstack developer with one year of experience using React and Node.js. Contact me if you need my services.",
+  "contact_me": "Contact Me",
+
+  "about_title": "About Me",
+  "about_name": "I am Bergene SOGNINOU",
+  "about_description": "Passionate about technology and design, I am a versatile and creative professional. My vision is to create innovative web solutions. With expertise in fullstack development, graphic design with Figma, and WordPress development, I combine technical skills and aesthetic sense to deliver high-quality projects. I am driven by a constant desire to learn and adapt to technological changes, always keeping the user at the center of my priorities.",
+  "view_cv": "View CV",
+
+  "competences_title": "Skills",
+  "skill_html": "HTML5",
+  "skill_css": "CSS3",
+  "skill_js": "JavaScript",
+  "skill_django": "React",
+  "skill_laravel": "PHP",
+  "skill_ui": "UX/UI",
+
+  "projects_title": "My Projects",
+  "project_ecommerce": "E-commerce Platform",
+  "project_sante": "Health & Wellness Platform",
+  "project_location": "Car Rental",
+
+  "footer_name": "BNumerique",
+  "footer_copyright": "All rights reserved"
+}
